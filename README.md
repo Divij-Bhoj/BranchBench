@@ -24,16 +24,20 @@ This project studies:
 
 ## Build
 
+```bash
 mkdir build
 cd build
 cmake ..
 make
+```
 
 ## Run
 
+```bash
 ./io_benchmark 500000
 ./io_benchmark 5000000
 ./io_benchmark 20000000
+```
 
 ## System Used for Benchmark
 
@@ -58,4 +62,5 @@ make
 - As dataset size increases, this fixed setup cost is amortized.
 - For large datasets (20M events), RDataFrame overhead reduces to ~4–5%.
 - In the steady-state regime, abstraction overhead becomes minor compared to per-event compute cost.
-Note: Relative differences are larger at small event counts due to framework initialization costs that are amortized at scale.
+
+**Note:** Relative differences are larger at small event counts due to framework initialization costs that are amortized at scale.
